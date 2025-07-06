@@ -18,6 +18,8 @@ FUP em PHP para:
 • Exibir o total de unidades vendidas.
 • Mostrar qual produto vendeu mais.
 
+https://github.com/YeddaMC/GTI3-WEB2-AULA5/tree/main/exercicio2
+
 ###3. Considere um array associativo com tarefas e seu status (pendente ou concluída).
 $tarefas = [
 "Revisar contratos" => "pendente",
